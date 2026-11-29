@@ -3,6 +3,10 @@
   font-size: calc(1vw + 1rem);
 }
 
+.link {
+  text-decoration: underline;
+}
+
 .imageDiv {
   width: 100%;
   display: flex;
