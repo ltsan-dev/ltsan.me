@@ -17,6 +17,7 @@
     "react": "19.2.4",
     "react-card-flip": "^1.2.3",
     "react-dom": "19.2.4",
+    "react-pageflip-enhanced": "^2.2.3",
     "react-parallax-tilt": "^1.7.328"
   },
   "devDependencies": {

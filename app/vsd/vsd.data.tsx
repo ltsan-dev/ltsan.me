@@ -1,5 +1,10 @@
 import type { Project } from "./vsd.types";
-import zine from "../../public/images/vsd/zine.png";
+import zine1 from "../../public/images/vsd/1.jpg";
+import zine2 from "../../public/images/vsd/2.jpg";
+import zine3 from "../../public/images/vsd/3.jpg";
+import zine4 from "../../public/images/vsd/4.jpg";
+import zine5 from "../../public/images/vsd/5.jpg";
+import zine6 from "../../public/images/vsd/6.jpg";
 import news1 from "../../public/images/vsd/news1.jpg";
 import news2 from "../../public/images/vsd/news2.jpg";
 import news3 from "../../public/images/vsd/news3.jpg";
@@ -9,7 +14,9 @@ import vsdCSS from '@/app/ui/vsd.module.css';
 export const projects: Record<number, Project> = {
   1: {
     title: "VSCode, Human Values, and AI",
-    images: [zine],
+    images: [zine1, zine2, zine3, zine4, zine5, zine6],
+    display: "zine",
+    caption: "A zine that informs VSCode users about the value tension and tradeoffs between learning and efficiency. Since this is a wicked problem, it isn't my place as a designer to choose between the two values, so the zine informs people to the best of my ability.",
     conceptual: {
       label: "Stakeholder Analysis",
       text: (
@@ -75,6 +82,9 @@ export const projects: Record<number, Project> = {
   2: {
     title: "Google News: Honesty vs Attention",
     images: [news1, news2, news3],
+    display: "gallery",
+    caption:
+      "A card paper prototype that sits over the Google News page. Each card shows only the news outlet, topic, tags, and a sentiment bar, so readers can decide whether to read an article, which supports honesty. Hovering over a card shows just the headline (second picture), so the choice is always up to the reader, which supports courtesy. The design is meant to work as a browser extension that edits the page itself.",
     conceptual: {
       label: "Stakeholder Analysis",
       text: (
@@ -113,7 +123,7 @@ export const projects: Record<number, Project> = {
       ),
     },
     technical: {
-      type: "Proactive",
+      type: "Retroactive",
       label: "Value-oriented mock-up, prototype, or field deployment",
       text: (
         <p>
@@ -134,6 +144,9 @@ export const projects: Record<number, Project> = {
   3: {
     title: "Trash Can; 2040",
     images: [env],
+    display: "single",
+    caption:
+      "A self-sufficient, solar-powered bin that sorts anything placed on its conveyor belt into recycle, trash, or yard waste. Each bin has a feature that speeds up recycling, such as a can crusher or a pizza box shredder, and the bins pull out from the back on wheels with carrying straps.",
     conceptual: {
       label: "Value Scenario",
       text: (

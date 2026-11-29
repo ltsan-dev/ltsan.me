@@ -11,7 +11,7 @@
   justify-content: center;
 }
 
-.mainContent h1 {
+.mainContent > h1 {
   width: calc(100% - 380px - 1rem);
   margin: 0 0 0 calc(380px + 1rem);
   font-size: 4rem;
@@ -58,18 +58,43 @@
   margin: 2rem 0 0.5rem 0;
 }
 
+.portfolioButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 10rem;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #395360;
+  background-color: aliceblue;
+  color: #000;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 4px 4px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolioButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px rgba(0, 0, 0, 0.5);
+}
+
+.portfolioButton:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 4px;
+}
+
 .statements {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   column-gap: 2rem;
   row-gap: 1rem;
-  margin: 0 0 2rem 0;
+  margin: 2rem 0 2rem 0;
   justify-content: space-evenly;
   align-items: center;
 }
 .statements button {
-  margin: 0;
+  margin: 1rem 0;
   font-style: italic;
 }
 .statements button[aria-pressed="true"] {
@@ -77,6 +102,12 @@
 }
 .statements button:hover {
   cursor: pointer;
+}
+
+.topic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .result {
@@ -100,4 +131,138 @@
 }
 .result_images {
   margin-top: 2rem;
+}
+
+.zine {
+  width: 4rem;
+}
+
+
+.cardContainer {
+  width: 16rem;
+  max-width: 100%;
+  aspect-ratio: 280 / 400;
+  transition: transform 0.25s ease;
+  perspective: 600px;
+  cursor: pointer;
+}
+
+.cardContainer:hover {
+  transform: translateY(-10px) scale(0.98);
+}
+
+/* selected = lifted higher, stays lifted on hover */
+.cardContainer.selected,
+.cardContainer.selected:hover {
+  transform: translateY(-1.5rem);
+}
+
+.cardContainer:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 4px;
+}
+
+.cardContainerTilt,
+.cardFace {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.3cqw;
+}
+
+.cardContainerTilt h1,
+.cardContainerTilt span,
+.cardContainerTilt img {
+  user-select: none;
+}
+
+.cardFace {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  container-type: inline-size;
+  padding: 0 0.3cqw;
+  border: rgb(74, 74, 74) solid min(max(1.5px, 0.27cqw), 2px);
+  background: lightgrey;
+
+}
+
+.selected .cardFace {
+  border: rgb(74, 74, 74) solid 5px;
+}
+
+.cardFace > .cardHeader {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: solid black 0.5cqw;
+}
+
+.cardFace > .cardHeader > h1 {
+  font-size: 7.5cqw;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0.3em auto;
+  text-align: center;
+}
+
+/* the picture: bordered box like your screenshot box */
+.cardFace .scDiv {
+  display: block;
+  flex: none;
+  width: 100%;
+  aspect-ratio: 4 / 2.5;
+  margin: 2cqw auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1cqw rgba(0, 0, 0, 0.2) solid;
+}
+
+.cardFace .scDiv > img {
+  width: 100%;
+  height: 100%;
+  object-position: top;
+  object-fit: cover;
+}
+
+.cardFace > p {
+  flex: 1;
+  width: 100%;
+  margin: 0 0 4cqw 0;
+  padding: 0.4cqw 1cqw;
+  overflow: hidden;
+  font-weight: 300;
+  font-size: 4cqw;
+  line-height: 6.2cqw;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1cqw rgba(0, 0, 0, 0.2) solid;
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+}
+
+.cardFace > .bottomTextDiv {
+  width: 100%;
+  height: 6cqw;
+  margin-top: auto;
+  margin-bottom: 0.4cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 4.8cqw;
+  color: #111;
+}
+
+
+@media (forced-colors: active) {
+  .cardFace {
+    border-color: CanvasText;
+    color: CanvasText;
+    background-color: Canvas !important;
+  }
+  .cardContainer:focus-visible {
+    outline-color: Highlight;
+  }
 }
