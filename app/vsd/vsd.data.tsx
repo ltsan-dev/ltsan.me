@@ -16,7 +16,7 @@ export const projects: Record<number, Project> = {
     title: "VSCode, Human Values, and AI",
     images: [zine1, zine2, zine3, zine4, zine5, zine6],
     display: "zine",
-    caption: "A zine that informs VSCode users about the value tension and tradeoffs between learning and efficiency. Since this is a wicked problem, it isn't my place as a designer to choose between the two values, so the zine informs people to the best of my ability.",
+    caption: "A zine that informs VSCode users about the value tension and tradeoffs between learning and efficiency.",
     conceptual: {
       label: "Stakeholder Analysis",
       text: (
@@ -60,7 +60,7 @@ export const projects: Record<number, Project> = {
       )
     },
     technical: {
-      type: "Retroactive",
+      type: "Proactive",
       label: "Technical Teardown",
       text: (
         <p>
@@ -84,77 +84,88 @@ export const projects: Record<number, Project> = {
     images: [news1, news2, news3],
     display: "gallery",
     caption:
-      "A card paper prototype that sits over the Google News page. Each card shows only the news outlet, topic, tags, and a sentiment bar, so readers can decide whether to read an article, which supports honesty. Hovering over a card shows just the headline (second picture), so the choice is always up to the reader, which supports courtesy. The design is meant to work as a browser extension that edits the page itself.",
+      "A card paper prototype of a browser extension for the Google News page. simplifying news to the outlet, topic, tags, and a sentiment bar. Hovering over the card shows the headline. Readers are given choice of information- supporting honesty and courtesy.",
     conceptual: {
       label: "Stakeholder Analysis",
       text: (
         <p>
-          I chose Google News because I value being informed, but I also value honesty and courtesy.{" "}
-          In the conceptual investigation, I used the method <em>Stakeholder Analysis</em> to find my direct and indirect stakeholders.{" "}
-          My direct stakeholders are news readers, and my indirect stakeholders are the news outlets. I created the following table:
+          I chose Google News because I think news can be very polarizing these days.{" "}
+          In this conceptual investigation, I used the method <em>Stakeholder Analysis</em> to find my direct and indirect stakeholders.{" "}
+          My direct stakeholders include news readers, news outlets, Google and my indirect stakeholders include people being reported on and politicians. I created the following table:
         </p>
       ),
       stakeholders: [
-        { stakeholder: "(Direct) News readers", harms: "Negative news hurts honesty and courtesy", benefits: "Being informed" },
-        { stakeholder: "(Indirect) News outlets", harms: "Less attention/clicks if honesty and courtesy are prioritized", benefits: "Negative news generates more clicks and more revenue" },
+        { stakeholder: "(Direct) News readers", harms: "Emotional news, misinformation, biased information", benefits: "Being informed quickly, different news outlets" },
+        { stakeholder: "(Direct) News outlets", harms: "Time spent signing up for Google Publishing", benefits: "Reach more people, more ad revenue" },
+        { stakeholder: "(Direct) Google", harms: "Less users if misinformation drives them away", benefits: "People like their site, more users, more ad revenue" },
+        { stakeholder: "(Indirect) People being reported on", harms: "Misrepresentation, biased representation", benefits: "More reach about their story" },
+        { stakeholder: "(Indirect) Politicians", harms: "Misrepresentation, biased representation", benefits: "More reach about their story" },
       ],
     },
     empirical: {
       label: "Value Source Analysis",
       text: (
         <p>
-          Following the stakeholder analysis, I used the method <em>Value Source Analysis</em> to cover the values each stakeholder has and any value tensions.{" "}
+          Following the conceptual investigation and stakeholder analysis, I used empirical investigation to build upon the stakeholder table that I recorded.{" "}
+          To facilitate the empirical investigation, I used the method <em>Value Source Analysis</em>. This method covers what values each stakeholder has, noting any value tensions.{" "}
+          Values are bucketed in terms of Project-Supported Values (what values the project has), Designer Values (what values I have as the designer) and Stakeholder Values (values of the stakeholders).{" "}
           Using this method resulted in these values and conclusion:
         </p>
       ),
       values: (
         <>
           <div className={vsdCSS.values}>
-            <p>Designer Values: Being informed, Honesty, Courtesy</p>
-            <p>Stakeholder Values (news readers): Honesty, Courtesy, Being informed</p>
-            <p>Stakeholder Values (news outlets): Attention/Clicks</p>
+            <p>Project-Supported Values: Visual, Quality</p>
+            <p>Designer Values: Truth, Empathy, Understanding</p>
+            <p>Stakeholder Values: Honesty, Courtesy, Being informed, Profit, Attention/Clicks</p>
           </div>
           <p className={vsdCSS.valuesConclusion}>
-            The values of <strong>Honesty</strong> and <strong>Courtesy</strong> for readers conflict with the news outlets&apos; value of <strong>Attention</strong>.{" "}
-            News outlets vastly benefit from negative news that generates more clicks and revenue, while this hurts honesty and courtesy for readers.{" "}
-            It is difficult to balance both values, so this is a wicked problem.
+            The values of <strong>Honesty</strong> and <strong>Courtesy</strong> for readers and <strong>Truth</strong> from the designer (me) conflict with the news outlets&apos; value of <strong>Attention/Clicks/Profit</strong>.{" "}
+            News outlets vastly benefit from negative news that generates more clicks and revenue, while this hurts truthful information that shows honesty and courtesy for readers.{" "}
+            It is difficult to balance both values, so this a value tension.
           </p>
         </>
       ),
     },
     technical: {
-      type: "Retroactive",
+      type: "Retroactive/Proactive",
       label: "Value-oriented mock-up, prototype, or field deployment",
       text: (
         <p>
-          Because this is a wicked problem, I decided to design with a <strong>Design Trade-Off</strong> in mind: losing the news outlets&apos; value of attention in favor of the readers&apos; honesty and courtesy.{" "}
-          This led me to a redesign of Google News for my technical investigation, with a major focus on honesty and courtesy.{" "}
-          My design is a card paper prototype that goes over the news page. For each news page, it shows only 4 features: the news outlet, the topic, the tags, and the sentiment bar.{" "}
-          The sentiment bar is a scale that shows the reader whether the page is more negative (aggressive language, drama, bad news, etc.) or positive (happy language, good news, etc.).{" "}
-          My thinking was that this information should be enough for a reader to decide if they want to read the article, creating honesty.{" "}
-          It also emphasizes courtesy: instead of a headline &quot;making&quot; you click, it&apos;s up to you.{" "}
-          The other feature (in the second picture) is a page shown when you hover over a card. It simply shows the headline of the article, so you can decide if you really want to read it. Again, this emphasizes courtesy through choice.
+          Because this is a value tension, I decided to prioritize readers' values of Honesy and Courtesy over the news outlet's value of Attention. To do this, I conducted a technical investigation with the <strong>Value-oriented prototype</strong> method. This led me to a redesign prototype of Google News, with a major focus on honesty and courtesy. My design is a card paper prototype that goes over the news page (which would be implemented as a browser extension). For each news page, it shows only 4 features: the news outlet, the topic, the tags, and the sentiment bar. The sentiment bar is a scale that shows the reader whether the page is more negative (aggressive language, drama, bad news, etc.) or positive (happy language, good news, etc.). My thinking was that this information should be enough for a reader to decide if they want to read the news article or not, creating honesty. It also emphasizes courtesy where instead of a headline "making" you click, it's up to you. The other feature (in the second picture) shows a page when you hover over it. It simply shows the headline of the article, so you can decide if you want to really read it or not. Again, emphasizing courtesy with choice. Also, I didn't do any research on values, I just assumed the values. This is fine for a prototype, but features like the sentiment bar and tags should be researched and reiterated on to confirm values.
+          It also emphasizes courtesy: instead of a headline &quot;making&quot; you click, it&apos;s up to you. The other feature (in the second picture) is a page shown when you hover over a card. It simply shows the headline of the article, so you can decide if you really want to read it. Again, this emphasizes courtesy through choice. 
         </p>
       ),
     },
     result_text:
-      "I also approached the design as a browser extension. That way, you could use the Google News page like normal, but the redesign would edit the page itself, making things seamless. " +
-      "I didn't do any research on values, I just assumed them. This is fine for a prototype, but features like the sentiment bar and tags should be researched and iterated on to confirm the values.",
+      "I approached the design as a browser extension. That way, you could use the Google News page like normal, but the redesign would edit the page itself, making things seamless. " +
+      "I didn't do any research on values, I just assumed them. This is fine for a prototype, but features like the sentiment bar and tags should be researched and iterated on to confirm the values. From left to right: original Google News page, Re-design, Re-design when hovering over page.",
   },
   3: {
     title: "Trash Can; 2040",
     images: [env],
     display: "single",
     caption:
-      "A self-sufficient, solar-powered bin that sorts anything placed on its conveyor belt into recycle, trash, or yard waste. Each bin has a feature that speeds up recycling, such as a can crusher or a pizza box shredder, and the bins pull out from the back on wheels with carrying straps.",
+      "A self-sufficient, solar-powered bin that sorts trash into recycle, trash, or yard waste. Each bin has features such as crushers or shredders, and the bins pull out from the back on wheels with carrying straps.",
     conceptual: {
       label: "Value Scenario",
       text: (
+        <>
         <p>
           In the conceptual investigation, I used the method <em>Value Scenario</em> to imagine how a technology could affect values in the future.{" "}
-          My design takes on the technology of trash, recycle, and yard waste bins, set in 2040, where components are probably cheap and solar technology is powerful enough to sustain a self-sufficient product.{" "}
-          The scenario is an electronic sorting bin that classifies any item you put on its conveyor belt and sorts it into recycle, trash, or yard waste.
+          My design takes on the technology of trash, recycle, and yard waste bins. It is set in 2040, where components are probably cheap and solar technology is powerful enough to sustain a self-sufficient product. The value scenario is as follows (I had a bit of fun writing it):
         </p>
+        <p className={vsdCSS.quote}>
+          "The year is 2040. AI cars are prevelant in cities, and robot agents are common. But, America still has a huge problem with Environmental Sustainability. Millions of recycling and yard waste are being shoved into landfills because we are consuming too much- too much food, too much electronics, too much everything. One day, Jermaine is out shopping with his family at Southcenter Mall. It was around lunch time, and he was thinking of getting food at the food court. But, his family is very controlling- and wants pizza because "It's pizza time!", they say. So he orders a pizza from his favorite pizza place and gets it delivered to his house by an AI delivery robot. His family enjoys it, and he does as well since they paid for it. But when they were all done with their food- the family pushed Jermaine to drive them back home ASAP to check a the AI dog, seeing that he was going crazy on the security camera. The problem was- they still had the Pizza Box and needed to throw it away quickly. With his family pushing him, he ran to the trash can. But was stopped by his own indecision- "which bin should I throw this pizza box in?" He knew it was either recyle or yard waste, since it's a cardbox box. He tried to throw the box in the recycle since he was in a hurry, but it was full. "Damn!" he yelled. And then he just threw it in the trash. He ran back to his family who was yelling at him to drive them urgently to their rampaging AI dog.
+        </p>
+        <p><strong>Implications</strong></p>
+        <ul>
+          <li><strong>Stakeholders:</strong> America, Recycling Corporations, Regular People, The Environment</li>
+          <li><strong>Pervasiveness:</strong> More waste from overconsumption</li>
+          <li><strong>Time:</strong> Future scenario</li>
+          <li><strong>Systemic Effects:</strong> Harm to the environment; Less care for environment; New entertainment technology prioritized over environment</li>
+        </ul>
+        </>
       ),
     },
     empirical: {
@@ -168,13 +179,12 @@ export const projects: Record<number, Project> = {
       values: (
         <>
           <div className={vsdCSS.values}>
-            <p>Designer Values: Environmental Sustainability, Convenience</p>
-            <p>Stakeholder Values (the environment and recycling companies): Environmental Sustainability, Efficiency</p>
-            <p>Stakeholder Values (people): Convenience</p>
+            <p>Project-Supported Values: Visual, Quality</p>
+            <p>Designer Values: Environmental Sustainability, Hope, Empathy</p>
+            <p>Stakeholder Values: Environmental Sustainability, Cost, Convenience</p>
           </div>
           <p className={vsdCSS.valuesConclusion}>
-            There is a value tension between <strong>the environment and recycling companies</strong> and <strong>people</strong>.{" "}
-            The environment and recycling companies can&apos;t keep up with our amounts of trash, but people can be lazy, don&apos;t know enough, are in a rush, or just don&apos;t care enough about the environment to put things in the right bins.
+            There is a value tension between the <strong>Environemntal Sustainability</strong> and <strong>Convenience</strong>. The environment and recycling companies can&apos;t try to keep the environment clean using recylcing. But people might value convenience over the environment, and fail to put things in the right bins. Which I as a person completely understand- but there lies a problem with the system, and a big value tension. People have to fight between the values of Convenience and Environemntal Sustainability when throwing away trash. 
           </p>
         </>
       ),
@@ -184,16 +194,11 @@ export const projects: Record<number, Project> = {
       label: "Value-oriented mock-up, prototype, or field deployment",
       text: (
         <p>
-          I designed this technology with the value tension in mind.{" "}
-          It features an electronic sorting system that classifies any item you put on the conveyor belt and puts it into the specific bin: recycle, trash, or yard waste.{" "}
-          Each bin has a feature that speeds up the recycling process, such as a crusher for cans or a shredder for pizza boxes.{" "}
-          The bins pull out from the back with wheels and straps so they are easy to carry.{" "}
-          The whole technology is self-sufficient, with solar panels on top.
+        For the technical investigation, I used the <strong>value-oriented prototype</strong> method. This design was made with value tension of Convenience vs Environmental Sustainability in mind. My prototype solves the value tension by making it convenient for people (just throw it on the belt) while still protecting the environment by sorting the trash automatically. It also targets key values of Recycling Companies such as Cost, by speeding up the recycling process (shredding, crushing, no more manual sorting) and doing this technology in 2040 when components are cheap. This supports environmental sustainability at a nation-wide scale, and would help Jermaine a lot in his value scenario.
         </p>
       ),
     },
     result_text:
-      "This design solves the value tension by making it convenient for people (just throw it on the belt) and by speeding up the recycling process for companies (shredding, crushing, no more manual sorting). " +
-      "This supports environmental sustainability by speeding up the recycling process for our trash at a nation-wide scale.",
+      "My design takes on the technology of trash, recycle and yard waste bins. It features an electronic sorting system that classifies any items you put on the conveyor belt and puts them into the specific bins of recycle, trash and yard waste. Each bin has a specific feature that helps speed up the recycling process, such as a crusher for cans or shredder for pizza boxes. The bins pull out from the back with wheels and straps to carry them easily. The whole technology is self-sufficient with solar panels on the top of it. This is done in 2040, where components are probably cheap and solar technology is powerful enough to sustain this technology.",
   },
 };
