@@ -32,6 +32,9 @@ importers:
       react-dom:
         specifier: 19.2.4
         version: 19.2.4(react@19.2.4)
+      react-pageflip-enhanced:
+        specifier: ^2.2.3
+        version: 2.2.3
       react-parallax-tilt:
         specifier: ^1.7.328
         version: 1.7.337(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -1788,6 +1791,9 @@ packages:
 
   react-is@16.13.1:
     resolution: {integrity: sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==}
+
+  react-pageflip-enhanced@2.2.3:
+    resolution: {integrity: sha512-Bkc7a/rkco2AHgMam9kjLvF5kbqx7ViMez+sMw5GKTxgepAjYJ5guO6brNn7YCWlmnzR/0Q3yei1iSlY309Mjw==}
 
   react-parallax-tilt@1.7.337:
     resolution: {integrity: sha512-aJnSROIT1NUgNJgOkN1G+XxlsRyc2fci06qKGRPlUEp4vyLDMsoKMOpVB1iN3QM+KeBEDLd8Cx1EVErB6mL/Cg==}
@@ -3853,6 +3859,8 @@ snapshots:
       scheduler: 0.27.0
 
   react-is@16.13.1: {}
+
+  react-pageflip-enhanced@2.2.3: {}
 
   react-parallax-tilt@1.7.337(react-dom@19.2.4(react@19.2.4))(react@19.2.4):
     dependencies:
