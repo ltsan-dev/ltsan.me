@@ -4,12 +4,13 @@
 import Image from "next/image";
 import type { Project } from "../vsd.types";
 import { Zine } from "./Zine";
+import vsdCSS from "@/app/ui/vsd.module.css";
 
 export function Showcase({ project }: { project: Project }) {
   const images = project.images ?? [];
 
   return (
-    <div>
+    <div className={vsdCSS.showcase}>
       {project.display === "zine" && <Zine images={images} />}
 
       {project.display === "gallery" && (

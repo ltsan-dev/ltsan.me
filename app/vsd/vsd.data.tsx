@@ -74,9 +74,7 @@ export const projects: Record<number, Project> = {
       { feature: "AI prompting generation", supports: "Efficiency, Cost", hinders: "Learning, Understanding" },
     ],
     },
-    result_text: "Using all of the methods together, armed me with enough takeaways to design an artifact. I designed a Zine, informing anyone who uses VSCode about the " +
-            "value tension and tradeoffs between learning and efficiency. Since this is a value tension and wicked problem, it wouldn't be my decision as a designer to choose between" +
-            "Efficiency and Learning. Thus, I chose to only inform people to my best ability."
+    result_text: "Using all of the methods together, armed me with enough takeaways to design an artifact. I designed a Zine, informing anyone who uses VSCode about the value tension and tradeoffs between learning and efficiency. Since this is a value tension and wicked problem, it wouldn't be my decision as a designer to choose between Efficiency and Learning. Thus, I chose to only inform people to my best ability. For the web version, use the Previous and Next buttons, the left and right keys, or dragging with the mouse to toggle between pages"
   },
 
   2: {

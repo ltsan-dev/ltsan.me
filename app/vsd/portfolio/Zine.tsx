@@ -63,12 +63,8 @@ export function Zine({ images }: { images: StaticImageData[] }) {
         </HTMLFlipBook>
       </div>
       <div className="flex gap-3">
-        <button type="button" onClick={() => book.current?.pageFlip().flipPrev()}>
-          ← Previous
-        </button>
-        <button type="button" onClick={() => book.current?.pageFlip().flipNext()}>
-          Next →
-        </button>
+        <button type="button" onClick={() => book.current?.pageFlip().flipPrev()}>← Previous</button>
+        <button type="button" onClick={() => book.current?.pageFlip().flipNext()}>Next →</button>
       </div>
     </div>
   );
