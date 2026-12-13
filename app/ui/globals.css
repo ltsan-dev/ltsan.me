@@ -15,16 +15,17 @@
 }
 
 :root {
-  --primary-color: #4361EE;
+  --navbar_bg: #FAFAFA;
+  --navbar_text: #0F172A;
   --secondary-color: #DFBBB1;
-  --background: #C4BBB8;
+  --background: #FAFAFA;
   --foreground: #000000;
-  --text: rgb(50, 50, 50);
+  --text: #0F172A;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #C4BBB8;
+    --background: #FAFAFA;
     --foreground: #000000;
   }
 }

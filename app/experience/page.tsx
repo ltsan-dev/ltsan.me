@@ -1,4 +1,4 @@
-import bioCSS from '../ui/bio.module.css';
+import experienceCSS from '../ui/experience.module.css';
 
 import CardRow from './components/CardRow';
 
@@ -8,7 +8,7 @@ import Link from 'next/link';
 
 export default function Page() {
   return <div className='main main-tm'>
-      <Link className={bioCSS.link} href="/vsd">Value Sensitive Design </Link>
+      <Link className={experienceCSS.link} href="/vsd">Value Sensitive Design </Link>
       <p style={{ margin: 'auto' }} >This is the experience page, WIP.</p>
     </div>
 
@@ -16,18 +16,18 @@ export default function Page() {
   // That would be so dope. Also add LeetCode under Computer Science as a skill or something.
 
   return <div className='main main-tm'>
-      <h1 className={bioCSS.title}>Career-wise, I've been:</h1>
+      <h1 className={experienceCSS.title}>Career-wise, I've been:</h1>
       <CardRow
         sA="studying" imgA={images.dbzRamen}
         sB="programming" imgB={images.nrtRamen}
         sC="learning" imgC={images.dbzPower}
       />
-      <h1 className={bioCSS.title}>For fun, I've been :</h1>
+      <h1 className={experienceCSS.title}>For fun, I've been :</h1>
       <CardRow
         sA="anime" imgA={images.dbzSS}
         sB="gaming" imgB={images.dbzRamen}
         sC="sports" imgC={images.jcoleWh}
       />
-      <h1>this the bio</h1>
+      <h1>this the experience</h1>
   </div>
 }

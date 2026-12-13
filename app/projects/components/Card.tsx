@@ -127,7 +127,7 @@ export default function Card({cardData, chosenData, setChosenCard, setCards }: C
     >
       <TiltLayer setFlipped={setFlipped} tiltEnabled={tiltEnabled}>
         <ReactCardFlip 
-          isFlipped={flipped}
+          isFlipped={true}
           flipDirection="horizontal" 
           containerStyle={{ width: '100%', height: '100%' }}>
           <CardFront cardData={cardData} />

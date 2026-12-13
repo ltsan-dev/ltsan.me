@@ -19,9 +19,10 @@
 
   background-color: color-mix(
     in srgb,
-    var(--primary-color) 96.5%,
+    var(--navbar_bg) 96.5%,
     transparent
   );
+  color: var(--navbar_text);
   border: 1px solid #395360;
   border-radius: 18px;
 
