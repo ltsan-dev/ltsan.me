@@ -4,8 +4,13 @@ import CardRow from './components/CardRow';
 
 import * as images from "@/public/images/personal";
 
+import Link from 'next/link';
+
 export default function Page() {
-  return <p style={{ margin: 'auto' }} >This is the experience page, WIP.</p>
+  return <div className='main main-tm'>
+      <Link className={bioCSS.link} href="/vsd">Value Sensitive Design </Link>
+      <p style={{ margin: 'auto' }} >This is the experience page, WIP.</p>
+    </div>
 
   // idea: a list of courses I've taken over college. Maybe in skill cards: Data Science, Software, Design, etc. and concepts that i'm familiar with. 
   // That would be so dope. Also add LeetCode under Computer Science as a skill or something.

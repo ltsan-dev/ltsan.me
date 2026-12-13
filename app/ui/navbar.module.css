@@ -8,6 +8,8 @@
   align-items: stretch;
   justify-content: flex-start;
 
+  color: black;
+
   position: fixed;
   z-index: 9;
 
