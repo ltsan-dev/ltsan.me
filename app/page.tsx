@@ -11,13 +11,13 @@ export default function Home() {
     <p className={homeCSS.subtitle}>Thanks for checking out my page!</p>
     <div className={homeCSS.content}>
       <div>
-        <div className={homeCSS.titleDiv}><h2 className={homeCSS.headshotTitle}>Lance Santos</h2></div>
-        <Image src={images.nrtRamen} alt="Headshot IMage" className={homeCSS.headshot} />
-      </div>
-      <div>
         <div className={homeCSS.titleDiv}><h2 className={homeCSS.sectionTitle}>About Me</h2></div>
         <p>I am a passionate developer, experienced in creating interactive full-stack applications. I have a wide amount of experience and knowledge in design, data vizualization, data science, machine learning, research methods and information architecture.
            I use all of these skills to engineer the best, complete application to solve problems. I am currently a student at the University of Washington majoring in Informatics with a Data Science option and Software Engineering focus.</p>
+      </div>
+      <div>
+        <div className={homeCSS.titleDiv}><h2 className={homeCSS.headshotTitle}>Lance Santos</h2></div>
+        <Image src={images.nrtRamen} alt="Headshot IMage" className={homeCSS.headshot} />
       </div>
       <div>
         <div className={homeCSS.titleDiv}><h2 className={homeCSS.sectionTitle}>Career Highlights</h2></div>
@@ -30,6 +30,7 @@ export default function Home() {
       </div>
       <div>
         <div className={homeCSS.titleDiv}><h2 className={homeCSS.sectionTitle}>Contact Info</h2></div>
+        <div className={homeCSS.links}>
         <p>
           LinkedIn:{' '}
           <Link href="https://www.linkedin.com/in/lance-santos-" target="_blank" rel="noopener noreferrer" className={homeCSS.contactLink}>
@@ -50,6 +51,7 @@ export default function Home() {
           LeetCode:{' '}
           <Link href="https://leetcode.com/u/ltsan-dev/" className={homeCSS.contactLink}>ltsan-dev</Link>
         </p>
+        </div>
       </div>
     </div>
   </div>

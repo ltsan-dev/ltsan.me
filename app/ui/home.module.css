@@ -11,21 +11,22 @@
 }
 
 .content {
-  display: flex;
-  flex-direction: row;
-  align-items: top;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(350px, 100%), 1fr)
+  );
+  align-items: start;
   gap: 0 3rem;
   padding: 0 1rem;
   margin-top: 2rem;
 }
-.content > div:first-child {
-  flex: 0 0 380px;
-}
-.content > div:not(:first-child) {
-  flex: 1 1 300px;
-  min-width: 300px;
+.content > div {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  flex: 1 1 400px;
 }
 .headshotTitle {
   font-size: 2rem;
@@ -36,7 +37,7 @@
   width: 380px; 
   height: auto;
   border: 1px solid black;
-  margin-top: 1.4rem;
+  margin-top: 0.5rem;
 }
 .sectionTitle {
   font-size: 1rem;
@@ -54,7 +55,12 @@
   height: 3rem;
   display: flex;
   align-items: flex-end;
+  justify-content: center;
   margin-bottom: 1rem;
+}
+
+.links {
+  text-align: start;
 }
 
 .contactLink {
