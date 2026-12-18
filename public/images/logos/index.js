@@ -13,3 +13,7 @@ export { default as p5 } from "./P5.js-logo.svg";
 export { default as r } from "./R-logo.svg";
 export { default as react } from "./React-logo.svg";
 export { default as sql } from "./SQL-logo.svg";
+export { default as googleTranslate } from "./Google Translate-logo.svg";
+export { default as supabase } from "./Supabase-logo.svg";
+export { default as geminiAI } from "./Gemini AI-logo.svg";
+export { default as vercel } from "./Vercel-logo.svg";
