@@ -25,7 +25,6 @@ export default function Home() {
           <li>Worked in a total of 14 teams over 3 years, developing applications, creating designs, presenting findings, coding visualizations and more.</li>
           <li>Enginnered multiple full-stack applications using various technologies, including React, Firebase, Azure, Express, MongoDB and more.</li>
           <li>Achieved Dean's List for 7 consecutive quarters while being engaged in a wide variety of intense classes such as Data Structures, Algorithms, Data Science, Artificial Intelligence, C and C++, Design, Software Architecture, Databases and more.</li>
-          <li>Programmed this website and other personal projects while juggling classes and life.</li>
         </ul>
       </div>
       <div>

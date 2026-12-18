@@ -10,8 +10,8 @@ const cards: Card[] = [
     colors: [colors.fs],
     name: 'DubCards',
     desc: 'DubCards is a University of Washington-themed trading card game where users can buy, sell, favorite, and trade digital cards with friends.',
-    mainTech: ['Express', 'MongoDB',  'Azure', 'Node.js', 'JavaScript'],
-    sideTech: ['Mongoose', 'HTML', 'CSS'],
+    mainTech: ['Express', 'MongoDB',  'Azure'],
+    sideTech: ['JavaScript', 'HTML', 'CSS'],
     link: 'https://dubcards.onrender.com', 
     dates: {
       start: new Date('2025-12-30'),
@@ -55,8 +55,8 @@ const cards: Card[] = [
     colors: [colors.fe],
     name: 'Blitz Fantasy',
     desc: 'A web application that provides a complete fantasy football experience, serving up live NFL metrics and real-time league data for users.',
-    mainTech: ['React', 'Firebase', 'HTML', 'JavaScript', 'CSS'],
-    sideTech: ['Git'],
+    mainTech: ['React', 'Firebase'],
+    sideTech: ['JavaScript', 'CSS'],
     link: 'https://blitz-fantasy.web.app/',
     dates: {
       start: new Date('2025-04-01'),
@@ -70,8 +70,8 @@ const cards: Card[] = [
     colors: [colors.fs],
     name: 'BALLER//BROWSER',
     desc: 'A fantasy basketball marketplace and lineup builder where users can browse, search, and purchase NBA players to assemble custom rosters.',
-    mainTech: ['Express', 'SQL', 'R', 'JavaScript', 'Node.js'],
-    sideTech: ['HTML', 'CSS'],
+    mainTech: ['Express', 'SQLite',],
+    sideTech: ['HTML', 'CSS','JavaScript'],
     link: 'https://baller-browser.onrender.com/', 
     dates: {
       start: new Date('2024-04-01'),
@@ -85,12 +85,27 @@ const cards: Card[] = [
     colors: [colors.fs],
     name: "LeBron's Legacy",
     desc: "A browser-based game where you step into the role of LeBron James to save humanity from alien forces, taking crucial shots from anywhere on the court using his real-world shooting statistics.",
-    mainTech: ['Node.js', 'Express', 'JavaScript'],
-    sideTech: ['HTML', 'CSS'],
+    mainTech: ['Express'],
+    sideTech: ['HTML', 'CSS', 'JavaScript'],
     link: 'https://lebrons-legacy.onrender.com/',
     dates: {
       start: new Date('2024-04-01'),
       end: new Date('2024-05-01'),
+    },
+  },
+  {
+    id: '7',
+    type: 'Full-stack',
+    rarity: 1,
+    colors: [colors.fs],
+    name: "Wingman",
+    desc: "A real-time, multi-lingual AI business dashboard that helps receive, report, summarize and visualize feedback. Customers can scan the business's custom QR code and leave a review in any supported language. Wingman handles the translation.",
+    mainTech: ['React', 'Vercel', 'Gemini AI'],
+    sideTech: ['Google Translate', 'Supabase'],
+    link: 'https://wingman-bice-one.vercel.app/',
+    dates: {
+      start: new Date('2026-09-01'),
+      end: new Date('2024-12-18'),
     },
   }
 ];
